@@ -1,0 +1,6 @@
+{
+  "name": "Number Base Converter with Steps",
+  "description": "Convert numbers across Binary, Octal, Decimal, and Hexadecimal with step-by-step multiplication, division, fractional, and bit-grouping breakdowns.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
